@@ -1,0 +1,195 @@
+
+Charters.png
+size: 512, 384
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+NationIcons/Hudson's Bay Company
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/British East India Company
+  rotate: false
+  xy: 130, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Dutch East India Company
+  rotate: false
+  xy: 258, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Swiss Confederation
+  rotate: false
+  xy: 386, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Argentina
+  rotate: false
+  xy: 2, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Saudi Arabia
+  rotate: false
+  xy: 130, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Republic of Singapore
+  rotate: false
+  xy: 258, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+NationIcons/Hanseatic League
+  rotate: false
+  xy: 386, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fur Trading Post
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hudson's Bay Company Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Chartered Factory
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/British East India Company Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Spice Exchange
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Dutch East India Company Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Cantonal Bank
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Swiss Confederation Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Refrigerated Depot
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Argentina Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Sovereign Fund
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Saudi Arabia Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Transshipment Terminal
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Republic of Singapore Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hanseatic Kontor
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hanseatic League Industry Report
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+UnitIcons/Bay Trapper
+  rotate: false
+  xy: 258, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+UnitIcons/Company Sepoy
+  rotate: false
+  xy: 386, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+UnitIcons/East Indiaman
+  rotate: false
+  xy: 258, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
