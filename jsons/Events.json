@@ -1,0 +1,4050 @@
+[
+  {
+    "name": "Open Charter Desk",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [1] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Hudson's Bay Company Industry Report",
+    "text": "Furs count twice. Deer and every two worked tundra or snow tiles extend your network. Build Fur Trading Post for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn. Furs generate another private capital each turn.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 0–9",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 10–19",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 20–29",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 30–39",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 40–49",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 50–59",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 60–69",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 70–79",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 80–89",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 90–99",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 100",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 0–9",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 10–19",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 20–29",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 30–39",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 40–49",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 50–59",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 60–69",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 70–79",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 80–89",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 90–99",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 100",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Luxury Clothes",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Timber",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Hudson's Bay Company",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Investor Approval] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Civil Mandate] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Reach] to [min(10,(2*[Available Furs]+[Available Deer]+floor(([Worked [Tundra] Tiles]+[Worked [Snow] Tiles])/2))+2*[[Fur Trading Post] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Timber Firm Funds] to [min(9999,max(0,[Timber Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Timber Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+min(1,[Timber Firm Operating])+min(1,max(0,[Charter Reach]-4))-1-min(1,[Depression Turns])))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+min(1,max(0,[Standard of Living]-59))-min(1,max(0,45-[Standard of Living]))-min(1,[Dominant Firms])))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(1)))] <when number of [Available Furs] is more than [0]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter audit · Hudson's Bay Company",
+    "text": "A low rating has triggered a review. Boost one side or accept a six-turn freeze.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Pay dividends · 40 gold, approval +35",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [39]> <hidden from users>",
+          "Gain [-40] [Gold] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public relief · 30 private capital, mandate +35",
+        "uniques": [
+          "Only available <when number of [Private Capital] is more than [29]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-30)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Restructure · both +20, gold −10% for six turns",
+        "uniques": [
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(20)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(20)))] <hidden from users>",
+          "[-10]% [Gold] [in all cities] <for [6] turns> <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Winter Pelts",
+    "text": "Furs count twice. Deer and every two worked tundra or snow tiles extend your network.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Luxury Clothes · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [22] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Timber · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [2] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Merger on the Bay",
+    "text": "An operating site and an open slot allow a Timber charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Timber company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Timber Firm Owner] is between [0] and [0]> <when number of [Timber Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Timber Firm Owner] to [1] <hidden from users>",
+          "Set [Timber Firm Funds] to [80] <hidden from users>",
+          "Set [Timber Firm Scale] to [1] <hidden from users>",
+          "Set [Timber Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(12)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(12)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Beaver Stocks Decline",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Suspend trapping · approval −8, mandate +18, timber support for six turns",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(-8)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(18)))] <hidden from users>",
+          "Set [Timber Support] to [7] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(-15)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Department Stores",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Luxury Clothes · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [22] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Timber · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [2] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Hudson's Bay Company",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Investor Approval] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · Hudson's Bay Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Civil Mandate] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · Hudson's Bay Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Winter Pelts] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Merger on the Bay] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Available Furs] is less than [1]> <hidden from users>",
+          "Triggers a [Beaver Stocks Decline] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Department Stores] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review British East India Company Industry Report",
+    "text": "Cotton, silk, spices, sugar and open borders each add one point. Build Chartered Factory for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn. From five points remit two gold per turn for one supply reserve.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 0–9",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 10–19",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 20–29",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 30–39",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 40–49",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 50–59",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 60–69",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 70–79",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 80–89",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 90–99",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 100",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 0–9",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 10–19",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 20–29",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 30–39",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 40–49",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 50–59",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 60–69",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 70–79",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 80–89",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 90–99",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 100",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Clothing",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Ammunition",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle British East India Company",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Investor Approval] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Civil Mandate] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Reach] to [min(10,([Available Cotton]+[Available Silk]+[Available Spices]+[Available Sugar]+[Foreign Partners])+2*[[Chartered Factory] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Trade Firm Funds] to [min(9999,max(0,[Trade Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Trade Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+min(1,[Trade Firm Operating])+min(1,max(0,[Charter Reach]-4))-1-min(1,[Depression Turns])))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+min(1,max(0,[Standard of Living]-59))-min(1,max(0,45-[Standard of Living]))-min(1,[Dominant Firms])))] <hidden from users>",
+          "Gain [-2] [Gold] <when number of [Charter Reach] is more than [4]> <hidden from users>",
+          "Set [Supply Reserve] to [min(100,max(0,[Supply Reserve]+(1)))] <when number of [Charter Reach] is more than [4]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter audit · British East India Company",
+    "text": "A low rating has triggered a review. Boost one side or accept a six-turn freeze.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Pay dividends · 40 gold, approval +35",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [39]> <hidden from users>",
+          "Gain [-40] [Gold] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public relief · 30 private capital, mandate +35",
+        "uniques": [
+          "Only available <when number of [Private Capital] is more than [29]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-30)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Restructure · both +20, gold −10% for six turns",
+        "uniques": [
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(20)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(20)))] <hidden from users>",
+          "[-10]% [Gold] [in all cities] <for [6] turns> <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Customs at the Fort",
+    "text": "Cotton, silk, spices, sugar and open borders each add one point.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Clothing · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [7] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Ammunition · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [13] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The Revenue Grant",
+    "text": "An operating site and an open slot allow a Trade charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Trade company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Trade Firm Owner] is between [0] and [0]> <when number of [Trade Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Trade Firm Owner] to [1] <hidden from users>",
+          "Set [Trade Firm Funds] to [80] <hidden from users>",
+          "Set [Trade Firm Scale] to [1] <hidden from users>",
+          "Set [Trade Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(12)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(12)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sepoy Mutiny",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Negotiate local command · reserves −10, fatigue −15, mandate +15",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Supply Reserve] to [min(100,max(0,[Supply Reserve]+(-10)))] <hidden from users>",
+          "Set [War Fatigue] to [min(100,max(0,[War Fatigue]+(-15)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(-15)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Crown or Company",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Clothing · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [7] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Ammunition · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [13] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch British East India Company",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Investor Approval] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · British East India Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Civil Mandate] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · British East India Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Customs at the Fort] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [The Revenue Grant] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Social Unrest] is more than [29]> <hidden from users>",
+          "Triggers a [Sepoy Mutiny] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Crown or Company] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Dutch East India Company Industry Report",
+    "text": "Spices count twice. Harbors, open borders and the trade branch add one each. Build Spice Exchange for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn. From five points speculation rises by one. A listed trade firm earns two private capital.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 0–9",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 10–19",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 20–29",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 30–39",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 40–49",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 50–59",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 60–69",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 70–79",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 80–89",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 90–99",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Investor Approval · 100",
+        "uniques": [
+          "Only available <when number of [Investor Approval] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 0–9",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [0] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 10–19",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [10] and [19]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 20–29",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [20] and [29]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 30–39",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [30] and [39]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 40–49",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [40] and [49]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 50–59",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [50] and [59]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 60–69",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [60] and [69]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 70–79",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [70] and [79]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 80–89",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [80] and [89]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 90–99",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [90] and [99]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Civil Mandate · 100",
+        "uniques": [
+          "Only available <when number of [Civil Mandate] is between [100] and [100]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Pleasure Goods",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Luxury Goods",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Dutch East India Company",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Investor Approval] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Civil Mandate] to [55] <when number of [Charter Settlement] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Reach] to [min(10,(2*[Available Spices]+[Foreign Partners]+[[Harbor] Buildings]+[Trade Firm Overseas])+2*[[Spice Exchange] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Trade Firm Funds] to [min(9999,max(0,[Trade Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Trade Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+min(1,[Trade Firm Operating])+min(1,max(0,[Charter Reach]-4))-1-min(1,[Depression Turns])))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+min(1,max(0,[Standard of Living]-59))-min(1,max(0,45-[Standard of Living]))-min(1,[Dominant Firms])))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(1)))] <when number of [Charter Reach] is more than [4]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(2)))] <when number of [Trade Firm Listed] is more than [0]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter audit · Dutch East India Company",
+    "text": "A low rating has triggered a review. Boost one side or accept a six-turn freeze.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Pay dividends · 40 gold, approval +35",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [39]> <hidden from users>",
+          "Gain [-40] [Gold] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public relief · 30 private capital, mandate +35",
+        "uniques": [
+          "Only available <when number of [Private Capital] is more than [29]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-30)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(35)))] <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Restructure · both +20, gold −10% for six turns",
+        "uniques": [
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(20)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(20)))] <hidden from users>",
+          "[-10]% [Gold] [in all cities] <for [6] turns> <hidden from users>",
+          "Set [Charter Review] to [12] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Subscription",
+    "text": "Spices count twice. Harbors, open borders and the trade branch add one each.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Pleasure Goods · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [23] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Luxury Goods · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [24] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spice Auction",
+    "text": "An operating site and an open slot allow a Trade charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Trade company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Trade Firm Owner] is between [0] and [0]> <when number of [Trade Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Trade Firm Owner] to [1] <hidden from users>",
+          "Set [Trade Firm Funds] to [80] <hidden from users>",
+          "Set [Trade Firm Scale] to [1] <hidden from users>",
+          "Set [Trade Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(12)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(12)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Unpaid Dividends",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Freeze dividends · approval −15, speculation −25",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(-15)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(-25)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>",
+          "Set [Civil Mandate] to [min(100,max(0,[Civil Mandate]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>",
+          "Set [Investor Approval] to [min(100,max(0,[Investor Approval]+(-15)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Oceanic Credit",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Pleasure Goods · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [23] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Luxury Goods · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [24] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Dutch East India Company",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Investor Approval] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · Dutch East India Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Review] is between [0] and [0]> <when number of [Civil Mandate] is less than [25]> <hidden from users>",
+          "Triggers a [Charter audit · Dutch East India Company] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [First Subscription] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Spice Auction] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Speculation] is more than [49]> <hidden from users>",
+          "Triggers a [Unpaid Dividends] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Oceanic Credit] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Swiss Confederation Industry Report",
+    "text": "Peace grants one point per bank, partner and 25 credit. War suspends the entire bonus. Build Cantonal Bank for two points each. At three and six points earn one additional private capital per turn. At five points your Finance company earns two equity per turn. At peace with four points confidence rises by one. War costs two confidence each turn.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Paper Goods",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Medical Supplies",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Swiss Confederation",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Charter Reach] to [(1-[Wartime])*min(10,((1-[Wartime])*(floor([Credit Score]/25)+[[Bank] Buildings]+[Foreign Partners]))+2*[[Cantonal Bank] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Finance Firm Funds] to [min(9999,max(0,[Finance Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Finance Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(1)))] <when number of [Wartime] is between [0] and [0]> <when number of [Charter Reach] is more than [3]> <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(-2)))] <when number of [Wartime] is more than [0]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cantonal Deposits",
+    "text": "Peace grants one point per bank, partner and 25 credit. War suspends the entire bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Paper Goods · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [9] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Medical Supplies · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [16] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Alpine Clearing House",
+    "text": "An operating site and an open slot allow a Finance charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Finance company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Finance Firm Owner] is between [0] and [0]> <when number of [Finance Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Finance Firm Owner] to [1] <hidden from users>",
+          "Set [Finance Firm Funds] to [80] <hidden from users>",
+          "Set [Finance Firm Scale] to [1] <hidden from users>",
+          "Set [Finance Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Alpine Capital Flight",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Guarantee deposits · gold −8% for eight turns, confidence +15",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "[-8]% [Gold] [in all cities] <for [8] turns> <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Medical Finance",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Paper Goods · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [9] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Medical Supplies · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [16] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Swiss Confederation",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Cantonal Deposits] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Alpine Clearing House] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Wartime] is more than [0]> <hidden from users>",
+          "Triggers a [Alpine Capital Flight] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Medical Finance] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Argentina Industry Report",
+    "text": "Each wheat, cattle, processed food export and four surplus foodstuffs add one point. Build Refrigerated Depot for two points each. At three and six points earn one additional private capital per turn. At five points your Processed Food company earns two equity per turn. A foodstuffs price of 120 or more attracts two private capital.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Processed Food",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Foodstuffs",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Argentina",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Charter Reach] to [min(10,([Available Wheat]+[Available Cattle]+floor([Foodstuffs Surplus]/4)+[Processed Food Exports])+2*[[Refrigerated Depot] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Processed Food Firm Funds] to [min(9999,max(0,[Processed Food Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Processed Food Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(2)))] <when number of [Foodstuffs Price] is more than [119]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ranching Frontier",
+    "text": "Each wheat, cattle, processed food export and four surplus foodstuffs add one point.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Processed Food · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [20] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Foodstuffs · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [1] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cold Chain",
+    "text": "An operating site and an open slot allow a Processed Food charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Processed Food company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Processed Food Firm Owner] is between [0] and [0]> <when number of [Processed Food Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Processed Food Firm Owner] to [1] <hidden from users>",
+          "Set [Processed Food Firm Funds] to [80] <hidden from users>",
+          "Set [Processed Food Firm Scale] to [1] <hidden from users>",
+          "Set [Processed Food Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Grain Glut",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Open soup kitchens · relief for four turns, capital −15 at most",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Relief Turns] to [max(5,[Relief Turns])] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Export Diversification",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Processed Food · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [20] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Foodstuffs · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [1] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Argentina",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Ranching Frontier] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Cold Chain] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Foodstuffs Price] is less than [80]> <hidden from users>",
+          "Triggers a [Grain Glut] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Export Diversification] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Saudi Arabia Industry Report",
+    "text": "Oil adds two points. Three fuel output or one fuel export adds one. Build Sovereign Fund for two points each. At three and six points earn one additional private capital per turn. At five points your Fuel company earns two equity per turn. Net fuel exports attract two private capital per turn.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Fuel",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Industrial Chemicals",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Saudi Arabia",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Charter Reach] to [min(10,(2*[Available Oil]+floor([Fuel Output]/3)+[Fuel Exports])+2*[[Sovereign Fund] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Fuel Firm Funds] to [min(9999,max(0,[Fuel Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Fuel Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(2)))] <when number of [Fuel Exports] is more than [0]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Oasis Survey",
+    "text": "Oil adds two points. Three fuel output or one fuel export adds one.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Fuel · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [21] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Industrial Chemicals · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [10] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Oil Concessions",
+    "text": "An operating site and an open slot allow a Fuel charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Fuel company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Fuel Firm Owner] is between [0] and [0]> <when number of [Fuel Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Fuel Firm Owner] to [2] <hidden from users>",
+          "Set [Fuel Firm Funds] to [80] <hidden from users>",
+          "Set [Fuel Firm Scale] to [1] <hidden from users>",
+          "Set [Fuel Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Oil Price Shock",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Back chemicals · sector becomes chemicals, industry support for eight turns",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [10] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Industrial Chemicals Support] to [9] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Beyond Oil",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Fuel · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [21] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Industrial Chemicals · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [10] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Saudi Arabia",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Oasis Survey] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Oil Concessions] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Fuel Price] is less than [90]> <hidden from users>",
+          "Triggers a [Oil Price Shock] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Beyond Oil] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Republic of Singapore Industry Report",
+    "text": "Open borders and import and export values up to three each add points. One or two cities earn a compactness bonus. Build Transshipment Terminal for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn. Positive import value earns one political power per turn.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Consumer Electronics",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Computing Equipment",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Republic of Singapore",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Charter Reach] to [min(10,([Foreign Partners]+min(3,[Import Value])+min(3,[Export Value])+max(0,3-[Cities]))+2*[[Transshipment Terminal] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Trade Firm Funds] to [min(9999,max(0,[Trade Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Trade Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Political Power] to [min(120,max(0,[Political Power]+(1)))] <when number of [Import Value] is more than [0]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Strait Pilotage",
+    "text": "Open borders and import and export values up to three each add points. One or two cities earn a compactness bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Consumer Electronics · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [17] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Computing Equipment · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [18] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Container Hub",
+    "text": "An operating site and an open slot allow a Trade charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Trade company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Trade Firm Owner] is between [0] and [0]> <when number of [Trade Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Trade Firm Owner] to [1] <hidden from users>",
+          "Set [Trade Firm Funds] to [80] <hidden from users>",
+          "Set [Trade Firm Scale] to [1] <hidden from users>",
+          "Set [Trade Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Interrupted Shipping",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Air freight · production −8% for six turns, science +12% for six turns",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [6] turns> <hidden from users>",
+          "[+12]% [Science] [in all cities] <for [6] turns> <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Silicon Port",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Consumer Electronics · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [17] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Computing Equipment · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [18] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Republic of Singapore",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [Strait Pilotage] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Container Hub] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [External Shock] is more than [0]> <hidden from users>",
+          "Triggers a [Interrupted Shipping] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Silicon Port] event <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Review Hanseatic League Industry Report",
+    "text": "Markets, harbors and open borders each add a point. Build Hanseatic Kontor for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn. Two or more harbors earn one private capital per turn.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter Reach · 0",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 1",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 2",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 3",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 4",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 5",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 6",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 7",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 8",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 9",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Reach · 10",
+        "uniques": [
+          "Only available <when number of [Charter Reach] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 0",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 1",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 2",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 3",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Chapter · 4",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 0",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [0] and [0]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 1",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 2",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 3",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [3] and [3]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 4",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [4] and [4]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 5",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [5] and [5]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 6",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [6] and [6]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 7",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [7] and [7]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 8",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [8] and [8]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 9",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [9] and [9]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 10",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [10] and [10]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 11",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [11] and [11]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Charter Interval · 12",
+        "uniques": [
+          "Only available <when number of [Charter Interval] is between [12] and [12]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Timber",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [1] and [1]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Active sector · Furniture",
+        "uniques": [
+          "Only available <when number of [Charter Direction] is between [2] and [2]> <hidden from users>",
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Close industry report",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Settle Hanseatic League",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Set [Charter Desk] to [0] <hidden from users>",
+          "Set [Charter Interval] to [min(100,max(0,[Charter Interval]+(-1)))] <hidden from users>",
+          "Set [Charter Review] to [min(100,max(0,[Charter Review]+(-1)))] <hidden from users>",
+          "Set [Charter Reach] to [min(10,(min([Cities],[[Market] Buildings])+[[Harbor] Buildings]+[Foreign Partners])+2*[[Hanseatic Kontor] Buildings])] <hidden from users>",
+          "Set [Charter Settlement] to [min(9999,max(0,[Charter Settlement]+(1)))] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(min(2,floor([Charter Reach]/3)))))] <hidden from users>",
+          "Set [Timber Firm Funds] to [min(9999,max(0,[Timber Firm Funds]+(2)))] <when number of [Charter Reach] is more than [4]> <when number of [Timber Firm Owner] is more than [0]> <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(1)))] <when number of [[Harbor] Buildings] is more than [1]> <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Diet of Towns",
+    "text": "Markets, harbors and open borders each add a point.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Invest in Timber · output +20%, unrest +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [2] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(3)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invest in Furniture · output +20%, confidence +3",
+        "uniques": [
+          "Set [Charter Chapter] to [1] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [8] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(3)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Baltic Convoy",
+    "text": "An operating site and an open slot allow a Timber charter. Choose a development plan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Charter a Timber company · 80 equity, speculation +10",
+        "uniques": [
+          "Only available <when number of [Company Count] is less than [5]> <when number of [Timber Firm Owner] is between [0] and [0]> <when number of [Timber Firm Sites] is more than [0]> <hidden from users>",
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Timber Firm Owner] to [1] <hidden from users>",
+          "Set [Timber Firm Funds] to [80] <hidden from users>",
+          "Set [Timber Firm Scale] to [1] <hidden from users>",
+          "Set [Timber Firm Margin] to [50] <hidden from users>",
+          "Set [Company Count] to [min(5,max(0,[Company Count]+(1)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(10)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Invite investment · private capital +35, speculation +8",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(35)))] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works · living target +3, unrest −5",
+        "uniques": [
+          "Set [Charter Chapter] to [2] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Welfare] to [1] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(-5)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Port Defections",
+    "text": "Contracts are under pressure. Who should bear the losses?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Convene the diet · political power +15, gold −5% for six turns",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Political Power] to [min(120,max(0,[Political Power]+(15)))] <hidden from users>",
+          "[-5]% [Gold] [in all cities] <for [6] turns> <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public guarantee · 60 gold, confidence +8",
+        "uniques": [
+          "Only available <when number of [Gold] is more than [59]> <hidden from users>",
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Gain [-60] [Gold] <hidden from users>",
+          "Set [Business Confidence] to [min(100,max(0,[Business Confidence]+(8)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Write down assets · private capital −20 at most, unrest +4",
+        "uniques": [
+          "Set [Charter Chapter] to [3] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [Private Capital] to [min(999,max(0,[Private Capital]+(-20)))] <hidden from users>",
+          "Set [Social Unrest] to [min(100,max(0,[Social Unrest]+(4)))] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Federal Charter",
+    "text": "Choose a lasting direction. The selected sector receives a single 20% bonus.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Concentrate on Timber · production +5%, gold +3%, speculation +15",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [2] <hidden from users>",
+          "Set [Charter Direction] to [1] <hidden from users>",
+          "Set [Legacy Choice] to [1] <hidden from users>",
+          "Set [Speculation] to [min(100,max(0,[Speculation]+(15)))] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Diversify into Furniture · science +7%",
+        "uniques": [
+          "Set [Charter Chapter] to [4] <hidden from users>",
+          "Set [Charter Interval] to [12] <hidden from users>",
+          "Set [Investor Cooldown] to [4] <hidden from users>",
+          "Set [National Sector] to [8] <hidden from users>",
+          "Set [Charter Direction] to [2] <hidden from users>",
+          "Set [Legacy Choice] to [2] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charter dispatch Hanseatic League",
+    "presentation": "None",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [0] and [0]> <when number of [Era number] is more than [0]> <when number of [Charter Settlement] is more than [4]> <hidden from users>",
+          "Triggers a [First Diet of Towns] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [1] and [1]> <when number of [Era number] is more than [1]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Baltic Convoy] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is between [2] and [2]> <when number of [Overload] is more than [0]> <hidden from users>",
+          "Triggers a [Port Defections] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Post accounts",
+        "uniques": [
+          "Only available <when number of [Charter Chapter] is more than [1]> <when number of [Charter Chapter] is less than [4]> <when number of [Era number] is more than [3]> <when number of [Charter Reach] is more than [1]> <hidden from users>",
+          "Triggers a [Federal Charter] event <hidden from users>"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Fur Trading Post",
+    "uniqueTo": "Hudson's Bay Company",
+    "requiredTech": "Trapping",
+    "cost": 55,
+    "maintenance": 1,
+    "gold": 2,
+    "production": 1,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Hudson's Bay Company Industry Report",
+    "uniqueTo": "Hudson's Bay Company",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Hudson's Bay Company Industry Report] event <hidden from users>",
+      "Remove [Hudson's Bay Company Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Chartered Factory",
+    "uniqueTo": "British East India Company",
+    "requiredTech": "Currency",
+    "cost": 85,
+    "maintenance": 1,
+    "gold": 2,
+    "culture": 1,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "British East India Company Industry Report",
+    "uniqueTo": "British East India Company",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review British East India Company Industry Report] event <hidden from users>",
+      "Remove [British East India Company Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Spice Exchange",
+    "uniqueTo": "Dutch East India Company",
+    "requiredTech": "Compass",
+    "cost": 115,
+    "maintenance": 1,
+    "gold": 2,
+    "science": 1,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Dutch East India Company Industry Report",
+    "uniqueTo": "Dutch East India Company",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Dutch East India Company Industry Report] event <hidden from users>",
+      "Remove [Dutch East India Company Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Cantonal Bank",
+    "uniqueTo": "Swiss Confederation",
+    "requiredTech": "Banking",
+    "cost": 130,
+    "maintenance": 1,
+    "gold": 2,
+    "science": 2,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Swiss Confederation Industry Report",
+    "uniqueTo": "Swiss Confederation",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Swiss Confederation Industry Report] event <hidden from users>",
+      "Remove [Swiss Confederation Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Refrigerated Depot",
+    "uniqueTo": "Argentina",
+    "requiredTech": "Machinery",
+    "cost": 120,
+    "maintenance": 1,
+    "gold": 2,
+    "food": 2,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Argentina Industry Report",
+    "uniqueTo": "Argentina",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Argentina Industry Report] event <hidden from users>",
+      "Remove [Argentina Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Sovereign Fund",
+    "uniqueTo": "Saudi Arabia",
+    "requiredTech": "Biology",
+    "cost": 170,
+    "maintenance": 1,
+    "gold": 2,
+    "production": 2,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Saudi Arabia Industry Report",
+    "uniqueTo": "Saudi Arabia",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Saudi Arabia Industry Report] event <hidden from users>",
+      "Remove [Saudi Arabia Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Transshipment Terminal",
+    "uniqueTo": "Republic of Singapore",
+    "requiredTech": "Compass",
+    "cost": 110,
+    "maintenance": 1,
+    "gold": 2,
+    "science": 2,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Republic of Singapore Industry Report",
+    "uniqueTo": "Republic of Singapore",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Republic of Singapore Industry Report] event <hidden from users>",
+      "Remove [Republic of Singapore Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  },
+  {
+    "name": "Hanseatic Kontor",
+    "uniqueTo": "Hanseatic League",
+    "requiredTech": "Guilds",
+    "cost": 100,
+    "maintenance": 1,
+    "gold": 2,
+    "production": 1,
+    "uniques": [
+      "Comment [Adds two points to the national industry score.]"
+    ]
+  },
+  {
+    "name": "Hanseatic League Industry Report",
+    "uniqueTo": "Hanseatic League",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Charter Desk] is less than [1]> <hidden from users>",
+      "Triggers a [Open Charter Desk] event <hidden from users>",
+      "Triggers a [Review Hanseatic League Industry Report] event <hidden from users>",
+      "Remove [Hanseatic League Industry Report] [in this city] <hidden from users>",
+      "Comment [Purchase and return to the map to see your industry and charter.]"
+    ]
+  }
+]

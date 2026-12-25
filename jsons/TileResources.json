@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Charter Chapter",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Reach",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Interval",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Direction",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Investor Approval",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Civil Mandate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Settlement",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Review",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Desk",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  }
+]

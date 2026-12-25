@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Bay Trapper",
+    "uniqueTo": "Hudson's Bay Company",
+    "replaces": "Scout",
+    "unitType": "Scout",
+    "movement": 3,
+    "strength": 5,
+    "cost": 30,
+    "requiredTech": "Agriculture",
+    "obsoleteTech": "Scientific Theory",
+    "uniques": [
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "promotions": [
+      "Ignore terrain cost"
+    ]
+  },
+  {
+    "name": "Company Sepoy",
+    "uniqueTo": "British East India Company",
+    "replaces": "Musketman",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 24,
+    "cost": 125,
+    "requiredTech": "Gunpowder",
+    "obsoleteTech": "Rifling",
+    "uniques": [],
+    "upgradesTo": "Rifleman"
+  },
+  {
+    "name": "East Indiaman",
+    "uniqueTo": "Dutch East India Company",
+    "replaces": "Caravel",
+    "unitType": "Melee Water",
+    "movement": 5,
+    "strength": 22,
+    "cost": 120,
+    "requiredTech": "Astronomy",
+    "obsoleteTech": "Combustion",
+    "uniques": [
+      "[+1] Sight",
+      "Withdraws before melee combat <with [80]% chance>"
+    ],
+    "upgradesTo": "Ironclad"
+  }
+]

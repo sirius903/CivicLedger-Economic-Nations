@@ -1,0 +1,481 @@
+[
+  {
+    "name": "Hudson's Bay Company",
+    "leaderName": "Prince Rupert",
+    "adjective": [
+      "Hudson's Bay Company"
+    ],
+    "startBias": [
+      "Tundra"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Northern Fur Network",
+    "outerColor": [
+      23,
+      59,
+      55
+    ],
+    "innerColor": [
+      252,
+      231,
+      181
+    ],
+    "cities": [
+      "York Factory",
+      "Moose Factory",
+      "Fort Albany",
+      "Fort Churchill",
+      "Fort Edmonton",
+      "Fort Vancouver",
+      "Fort Garry",
+      "Fort Langley"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+1 Gold] from [Tundra] tiles [in all cities]",
+      "[+1 Gold] from [Snow] tiles [in all cities]",
+      "[+1 Production] from [Furs] tiles [in all cities]",
+      "[-4]% [Production] [in all cities]",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "[+6]% [Gold] [in all cities] <when number of [Investor Approval] is more than [74]>",
+      "[-8]% [Gold] [in all cities] <when number of [Investor Approval] is less than [25]>",
+      "[+6]% [Culture] [in all cities] <when number of [Civil Mandate] is more than [74]>",
+      "[-8]% [Production] [in all cities] <when number of [Civil Mandate] is less than [25]>",
+      "Comment [Furs count twice. Deer and every two worked tundra or snow tiles extend your network. Build Fur Trading Post for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Furs count twice. Deer and every two worked tundra or snow tiles extend your network. Build Fur Trading Post for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Luxury Clothes or develop Timber? Your capital offers a free industry report.",
+    "introduction": "Welcome to Hudson's Bay Company. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "British East India Company",
+    "leaderName": "Robert Clive",
+    "adjective": [
+      "British East India Company"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Royal Trade Charter",
+    "outerColor": [
+      129,
+      36,
+      57
+    ],
+    "innerColor": [
+      255,
+      231,
+      189
+    ],
+    "cities": [
+      "Fort William",
+      "Fort St George",
+      "Bombay Castle",
+      "Surat",
+      "Patna",
+      "Bencoolen",
+      "Fort Marlborough",
+      "Cossimbazar"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+2 Gold] from [Cotton] tiles [in all cities]",
+      "[+1 Gold] from [Spices] tiles [in all cities]",
+      "[+8]% [Production] [in all cities] <when number of [Wartime] is more than [0]>",
+      "[-5]% [Culture] [in all cities]",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "[+6]% [Gold] [in all cities] <when number of [Investor Approval] is more than [74]>",
+      "[-8]% [Gold] [in all cities] <when number of [Investor Approval] is less than [25]>",
+      "[+6]% [Culture] [in all cities] <when number of [Civil Mandate] is more than [74]>",
+      "[-8]% [Production] [in all cities] <when number of [Civil Mandate] is less than [25]>",
+      "Comment [Cotton, silk, spices, sugar and open borders each add one point. Build Chartered Factory for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Cotton, silk, spices, sugar and open borders each add one point. Build Chartered Factory for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Clothing or develop Ammunition? Your capital offers a free industry report.",
+    "introduction": "Welcome to British East India Company. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Dutch East India Company",
+    "leaderName": "Jan Pieterszoon Coen",
+    "adjective": [
+      "Dutch East India Company"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Seventeen Directors",
+    "outerColor": [
+      25,
+      47,
+      88
+    ],
+    "innerColor": [
+      255,
+      181,
+      73
+    ],
+    "cities": [
+      "Batavia",
+      "Ambon",
+      "Banda Neira",
+      "Malacca",
+      "Galle",
+      "Fort Zeelandia",
+      "Makassar",
+      "Deshima"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+2 Gold] from [Spices] tiles [in all cities]",
+      "[+8]% [Gold] [in all cities] <when number of [Foreign Partners] is more than [0]>",
+      "[-12]% [Gold] [in all cities] <when number of [Speculation] is more than [69]>",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "[+6]% [Gold] [in all cities] <when number of [Investor Approval] is more than [74]>",
+      "[-8]% [Gold] [in all cities] <when number of [Investor Approval] is less than [25]>",
+      "[+6]% [Culture] [in all cities] <when number of [Civil Mandate] is more than [74]>",
+      "[-8]% [Production] [in all cities] <when number of [Civil Mandate] is less than [25]>",
+      "Comment [Spices count twice. Harbors, open borders and the trade branch add one each. Build Spice Exchange for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Spices count twice. Harbors, open borders and the trade branch add one each. Build Spice Exchange for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Pleasure Goods or develop Luxury Goods? Your capital offers a free industry report.",
+    "introduction": "Welcome to Dutch East India Company. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Swiss Confederation",
+    "leaderName": "Alfred Escher",
+    "adjective": [
+      "Swiss Confederation"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Alpine Custody",
+    "outerColor": [
+      190,
+      37,
+      52
+    ],
+    "innerColor": [
+      255,
+      247,
+      229
+    ],
+    "cities": [
+      "Bern",
+      "Basel",
+      "Lausanne",
+      "Lucerne",
+      "Lugano",
+      "Winterthur",
+      "St Gallen",
+      "Chur"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+8]% [Gold] [in all cities] <when number of [Wartime] is between [0] and [0]>",
+      "[-15]% [Gold] [in all cities] <when number of [Wartime] is more than [0]>",
+      "[+1 Science] from [Hill] tiles [in all cities]",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "Comment [Peace grants one point per bank, partner and 25 credit. War suspends the entire bonus. Build Cantonal Bank for two points each. At three and six points earn one additional private capital per turn. At five points your Finance company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Peace grants one point per bank, partner and 25 credit. War suspends the entire bonus. Build Cantonal Bank for two points each. At three and six points earn one additional private capital per turn. At five points your Finance company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Paper Goods or develop Medical Supplies? Your capital offers a free industry report.",
+    "introduction": "Welcome to Swiss Confederation. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Argentina",
+    "leaderName": "Domingo Sarmiento",
+    "adjective": [
+      "Argentina"
+    ],
+    "startBias": [
+      "Grassland"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Granary of the Pampas",
+    "outerColor": [
+      112,
+      200,
+      230
+    ],
+    "innerColor": [
+      18,
+      38,
+      73
+    ],
+    "cities": [
+      "Buenos Aires",
+      "Cordoba del Plata",
+      "Rosario",
+      "Mendoza",
+      "La Plata",
+      "Salta",
+      "Santa Fe",
+      "Tucuman"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+1 Food, +1 Gold] from [Wheat] tiles [in all cities]",
+      "[+1 Production, +1 Gold] from [Cattle] tiles [in all cities]",
+      "[-6]% [Gold] [in all cities] <when number of [Foodstuffs Price] is less than [60]>",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "Comment [Each wheat, cattle, processed food export and four surplus foodstuffs add one point. Build Refrigerated Depot for two points each. At three and six points earn one additional private capital per turn. At five points your Processed Food company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Each wheat, cattle, processed food export and four surplus foodstuffs add one point. Build Refrigerated Depot for two points each. At three and six points earn one additional private capital per turn. At five points your Processed Food company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Processed Food or develop Foodstuffs? Your capital offers a free industry report.",
+    "introduction": "Welcome to Argentina. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Saudi Arabia",
+    "leaderName": "Abdulaziz",
+    "adjective": [
+      "Saudi Arabia"
+    ],
+    "startBias": [
+      "Desert"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Desert Concessions",
+    "outerColor": [
+      7,
+      88,
+      62
+    ],
+    "innerColor": [
+      255,
+      244,
+      201
+    ],
+    "cities": [
+      "Riyadh",
+      "Jeddah",
+      "Dammam",
+      "Dhahran",
+      "Tabuk",
+      "Jubail",
+      "Abha",
+      "Yanbu"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+1 Gold] from [Desert] tiles [in all cities]",
+      "[+3 Gold, +2 Production] from [Oil] tiles [in all cities]",
+      "[-10]% [Gold] [in all cities] <when number of [Fuel Output] is more than [0]> <when number of [Fuel Price] is less than [70]>",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "Comment [Oil adds two points. Three fuel output or one fuel export adds one. Build Sovereign Fund for two points each. At three and six points earn one additional private capital per turn. At five points your Fuel company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Oil adds two points. Three fuel output or one fuel export adds one. Build Sovereign Fund for two points each. At three and six points earn one additional private capital per turn. At five points your Fuel company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Fuel or develop Industrial Chemicals? Your capital offers a free industry report.",
+    "introduction": "Welcome to Saudi Arabia. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Republic of Singapore",
+    "leaderName": "Lee Kuan Yew",
+    "adjective": [
+      "Republic of Singapore"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "Free Port",
+    "outerColor": [
+      241,
+      228,
+      206
+    ],
+    "innerColor": [
+      165,
+      40,
+      59
+    ],
+    "cities": [
+      "Singapore Harbour",
+      "Jurong",
+      "Changi",
+      "Woodlands",
+      "Tampines",
+      "Punggol",
+      "Clementi",
+      "Serangoon"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+1 Gold] from [Coast] tiles [in all cities]",
+      "[+10]% [Science] [in all cities] <when number of [Cities] is less than [4]>",
+      "[-10]% [Gold] [in all cities] <when number of [External Shock] is more than [0]>",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "Comment [Open borders and import and export values up to three each add points. One or two cities earn a compactness bonus. Build Transshipment Terminal for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Open borders and import and export values up to three each add points. One or two cities earn a compactness bonus. Build Transshipment Terminal for two points each. At three and six points earn one additional private capital per turn. At five points your Trade company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Consumer Electronics or develop Computing Equipment? Your capital offers a free industry report.",
+    "introduction": "Welcome to Republic of Singapore. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  },
+  {
+    "name": "Hanseatic League",
+    "leaderName": "Heinrich Sudermann",
+    "adjective": [
+      "Hanseatic League"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Economic",
+    "uniqueName": "League of Ports",
+    "outerColor": [
+      73,
+      53,
+      93
+    ],
+    "innerColor": [
+      255,
+      223,
+      147
+    ],
+    "cities": [
+      "Lubeck",
+      "Visby",
+      "Rostock",
+      "Wismar",
+      "Stralsund",
+      "Danzig",
+      "Reval",
+      "Kontor Bergen"
+    ],
+    "spyNames": [
+      "Amber Courier",
+      "Blue Finch",
+      "Ivory Seal",
+      "Night Watch",
+      "Courier Seven",
+      "Brass Compass",
+      "Scarlet Sail",
+      "Silver Key"
+    ],
+    "uniques": [
+      "[+1 Production] from every [Market]",
+      "[+2 Gold] from every [Harbor]",
+      "[+6]% [Gold] [in all cities] <when number of [Foreign Partners] is more than [1]>",
+      "[-6]% [Gold] [in all cities] <when number of [Overload] is more than [0]>",
+      "[+5]% [Production] [in all cities] <when number of [Charter Reach] is more than [7]>",
+      "Comment [Markets, harbors and open borders each add a point. Build Hanseatic Kontor for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn.]"
+    ],
+    "startIntroPart1": "Markets, harbors and open borders each add a point. Build Hanseatic Kontor for two points each. At three and six points earn one additional private capital per turn. At five points your Timber company earns two equity per turn.",
+    "startIntroPart2": "Will you specialize in Timber or develop Furniture? Your capital offers a free industry report.",
+    "introduction": "Welcome to Hanseatic League. Let us establish a lasting exchange.",
+    "declaringWar": "Our negotiations have failed. Prepare your defenses.",
+    "attacked": "You shall pay dearly for this breach of trust.",
+    "defeated": "Our books are closed. Protect our people.",
+    "neutralHello": "What news from the markets?",
+    "hateHello": "State your terms quickly.",
+    "tradeRequest": "Would these terms suit both sides?"
+  }
+]
