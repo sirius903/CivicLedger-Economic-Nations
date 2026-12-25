@@ -1,10 +1,14 @@
-# CivicLedger - Economic Nations 0.1.0
+# CivicLedger - Economic Nations 0.1.1
 
-An optional Unciv expansion for Civ V - Gods & Kings with CivicLedger 0.7.0. Eight playable economies, three chartered companies, English and Korean. This is a game interpretation of historical trade networks.
+An optional Unciv expansion for Civ V - Gods & Kings with CivicLedger 0.8.0. Eight playable economies, three chartered companies, English and Korean. This is a game interpretation of historical trade networks.
+
+## 0.1.1 자동 무역
+
+CivicLedger 0.8.0의 무역소가 8개 문명을 거래 상대와 제재 대상으로 인식합니다. 허드슨만 회사, 영국 동인도 회사, 아르헨티나, 사우디아라비아는 특산품 수출 보너스를 받습니다. 네덜란드 동인도 회사는 수입 부담률이 10%p 낮아지고 스위스는 입고 시 신용도가 5 오릅니다. 싱가포르는 중계 무역 주문을 사용할 수 있으며 한자동맹은 도시당 무역 처리량이 1씩 최대 10 늘어납니다.
 
 ## 안드로이드 설치
 
-1. Unciv 모드 관리자에서 URL로 모드를 다운로드합니다. 아래 두 주소를 각각 입력하세요. CivicLedger 0.7.0이 설치되어 있다면 두 번째 주소만 사용합니다.
+1. Unciv 모드 관리자에서 URL로 모드를 다운로드합니다. 아래 두 주소를 각각 입력하세요. CivicLedger 0.8.0이 설치되어 있다면 두 번째 주소만 사용합니다.
    - https://github.com/sirius903/CivicLedger
    - https://github.com/sirius903/CivicLedger-Economic-Nations
 2. 게임을 재시작합니다. 새 게임에서 **Civ V - Gods & Kings**를 선택하고 **CivicLedger**, **CivicLedger Economic Nations** 순서로 확장 모드를 켜세요. 첫 번째 모드를 켜야 두 번째가 표시됩니다.

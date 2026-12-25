@@ -618,6 +618,7 @@ for i, (
         pts = f"(1-[Wartime])*{pts}"
     ops += [
         put(score, pts),
+        put("National Identity", 35 + i),
         inc(record, 1, 9999),
         inc(pc, f"min(2,floor([{score}]/3))", 999),
         inc(
