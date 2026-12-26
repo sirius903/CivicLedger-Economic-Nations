@@ -378,11 +378,12 @@ unitspec = [
     ),
 ]
 companyrules = [
-    bonus("Gold", 6, gt(share, 74)),
-    bonus("Gold", -8, lt(share, 25)),
+    bonus("Gold", 6, join(gt(share, 74), lt("Charter Status", 3))),
+    bonus("Gold", -8, join(lt(share, 25), lt("Charter Status", 3))),
     bonus("Culture", 6, gt(mandate, 74)),
     bonus("Production", -8, lt(mandate, 25)),
 ]
+exec((root / "networks.py").read_text(encoding="utf-8"))
 for i, (
     name,
     leader,
@@ -405,15 +406,14 @@ for i, (
     a, z = [hue(v) for v in color.split()]
     focus, other = [goods[x].split("|")[0] for x in [main, alt]]
     desc = tr(
-        f"{intro} Build {facility} for two points each. At three and six points earn one additional private capital per turn. At five points your {firm} company earns two equity per turn.",
-        f"{ko[intro]} {ko[facility]}마다 2점입니다. 3점과 6점에 각각 턴당 민간 자본 +1, 5점부터 해당 기업에 턴당 자기자본 +2입니다.",
+        f"{facility} strengthens your economic network. Industry, location, ten settlements and competitiveness contribute 20/20/40/20 points.",
+        f"{ko[facility]}로 산업 기반을 높입니다. 기반 20점, 입지 20점, 최근 10회 실적 40점, 경쟁력 20점.",
     )
     special = [
         [
             "[+1 Gold] from [Tundra] tiles [in all cities]",
             "[+1 Gold] from [Snow] tiles [in all cities]",
             "[+1 Production] from [Furs] tiles [in all cities]",
-            bonus("Production", -4),
         ],
         [
             "[+2 Gold] from [Cotton] tiles [in all cities]",
@@ -428,13 +428,12 @@ for i, (
         ],
         [
             bonus("Gold", 8, eq("Wartime", 0)),
-            bonus("Gold", -15, gt("Wartime", 0)),
+            bonus("Gold", -5, gt("Wartime", 0)),
             "[+1 Science] from [Hill] tiles [in all cities]",
         ],
         [
             "[+1 Food, +1 Gold] from [Wheat] tiles [in all cities]",
             "[+1 Production, +1 Gold] from [Cattle] tiles [in all cities]",
-            bonus("Gold", -6, lt("Foodstuffs Price", 60)),
         ],
         [
             "[+1 Gold] from [Desert] tiles [in all cities]",
@@ -478,7 +477,7 @@ for i, (
                 ]
             ],
             uniques=special
-            + [bonus("Production", 5, gt(score, 7))]
+            + [bonus("Production", 5, gt(score, 79))]
             + (companyrules if company else [])
             + ["Comment [" + desc + "]"],
             startIntroPart1=desc,
@@ -536,7 +535,7 @@ for i, (
             requiredTech=tech,
             cost=[55, 85, 115, 130, 120, 170, 110, 100][i],
             maintenance=1,
-            gold=2,
+            gold=1 if i == 0 else 2,
             **{
                 [
                     "production",
@@ -552,7 +551,7 @@ for i, (
             uniques=[
                 "Comment ["
                 + pair(
-                    "Adds two points to the national industry score.|특화 산업 발전도 2점을 제공합니다."
+                    "Industry base +5, up to 20. See industry report for operation.|산업 기반 +5, 최대 20점. 운영 방법은 산업 보고서에 표시됩니다."
                 )
                 + "]"
             ],
@@ -583,82 +582,10 @@ for i, (
             ],
         )
     )
-    rows = tier(score, 10) + tier(stage, 4) + tier(wait, 12)
-    if company:
-        rows += tier(share, 100, 10) + tier(mandate, 100, 10)
-    for idx, prod in enumerate([focus, other], 1):
-        rows.append(
-            row(
-                f"Active sector · {prod}|특화 업종 · {ko[prod]}",
-                [put(pending, 0)],
-                eq(policy, idx),
-            )
-        )
-    rows.append(row("Close industry report|산업 보고서 닫기", [put(pending, 0)]))
-    notes = [
-        "Furs generate another private capital each turn.|모피 보유 시 턴당 민간 자본 +1.",
-        "From five points remit two gold per turn for one supply reserve.|5점부터 턴당 2금을 본국에 송금하고 보급 비축 +1.",
-        "From five points speculation rises by one. A listed trade firm earns two private capital.|5점부터 투기 +1, 무역 기업 상장 시 민간 자본 +2.",
-        "At peace with four points confidence rises by one. War costs two confidence each turn.|평시 4점부터 신뢰 +1, 전시 신뢰 −2.",
-        "A foodstuffs price of 120 or more attracts two private capital.|식료품 시세 120 이상이면 민간 자본 +2.",
-        "Net fuel exports attract two private capital per turn.|연료 순수출 시 턴당 민간 자본 +2.",
-        "Positive import value earns one political power per turn.|수입 평가액이 양수이면 턴당 정치력 +1.",
-        "Two or more harbors earn one private capital per turn.|항구 2개 이상이면 턴당 민간 자본 +1.",
-    ][i].split("|")
-    event(
-        "Review " + title, desc + " " + notes[0] + "|" + ko[desc] + " " + notes[1], rows
-    )
     civ = f"<for [{name}] Civilizations>"
-    namekey = "Settle " + name
-    ops = [put(pending, 0), inc(wait, -1), inc(cool, -1)]
-    if company:
-        ops += [put(k, 55, eq(record, 0)) for k in [share, mandate]]
-    pts = f"min(10,({expr})+2*[[{facility}] Buildings])"
-    if i == 3:
-        pts = f"(1-[Wartime])*{pts}"
-    ops += [
-        put(score, pts),
-        put("National Identity", 35 + i),
-        inc(record, 1, 9999),
-        inc(pc, f"min(2,floor([{score}]/3))", 999),
-        inc(
-            firm + " Firm Funds",
-            2,
-            9999,
-            join(gt(score, 4), gt(firm + " Firm Owner", 0)),
-        ),
-    ]
-    if company:
-        ops += [
-            put(
-                share,
-                f"min(100,max(0,[Investor Approval]+min(1,[{firm} Firm Operating])+min(1,max(0,[{score}]-4))-1-min(1,[Depression Turns])))",
-            ),
-            put(
-                mandate,
-                "min(100,max(0,[Civil Mandate]+min(1,max(0,[Standard of Living]-59))-min(1,max(0,45-[Standard of Living]))-min(1,[Dominant Firms])))",
-            ),
-        ]
-    ops += [
-        [inc(pc, 1, 999, gt("Available Furs", 0))],
-        [
-            "Gain [-2] [Gold] " + gt(score, 4),
-            inc("Supply Reserve", 1, 100, gt(score, 4)),
-        ],
-        [inc(heat, 1, 100, gt(score, 4)), inc(pc, 2, 999, gt("Trade Firm Listed", 0))],
-        [
-            inc(trust, 1, 100, join(eq("Wartime", 0), gt(score, 3))),
-            inc(trust, -2, 100, gt("Wartime", 0)),
-        ],
-        [inc(pc, 2, 999, gt("Foodstuffs Price", 119))],
-        [inc(pc, 2, 999, gt("Fuel Exports", 0))],
-        [inc("Political Power", 1, 120, gt("Import Value", 0))],
-        [inc(pc, 1, 999, gt("[Harbor] Buildings", 1))],
-    ][i]
-    silent(namekey, ops)
-    rules.append(call(namekey, join("<upon turn start>", civ, gt("Cities", 0))))
+    network(i, name, facility, firm, report, desc, focus, other)
     # A single dispatch is evaluated after market and legislature eligibility.
-    routes = []
+    routes = milestones(i, name)
 
     def route(key, body, rows, condition):
         event(key, body, rows)
@@ -697,13 +624,13 @@ for i, (
                     ],
                 ),
             ],
-            join(eq(cool, 0), lt(share, 25)),
+            join(eq(cool, 0), lt("Charter Status", 3), lt(share, 25)),
         )
         routes.append(
             row(
                 "Post accounts|장부 결산",
                 [call("Charter audit · " + name)],
-                join(eq(cool, 0), lt(mandate, 25)),
+                join(eq(cool, 0), lt("Charter Status", 3), lt(mandate, 25)),
             )
         )
     s = stories[i]
@@ -752,6 +679,7 @@ for i, (
                 add(heat, 10),
             ],
             join(
+                gt("Charter Peak", 39),
                 lt("Company Count", 5),
                 eq(firm + " Firm Owner", 0),
                 gt(firm + " Firm Sites", 0),
@@ -760,9 +688,9 @@ for i, (
     )
     route(
         s[1],
-        f"An operating site and an open slot allow a {firm} charter. Choose a development plan.|해당 시설과 빈자리가 있으면 {firmkr} 기업을 설립할 수 있습니다. 발전 계획을 정하세요.",
+        f"40 points, an operating site and an open slot allow a {firm} charter. Choose a development plan.|최고 발전도 40, 해당 시설과 빈자리가 있으면 {firmkr} 기업을 설립할 수 있습니다. 발전 계획을 정하세요.",
         options,
-        join(eq(stage, 1), gt("Era number", 1), gt(score, 1)),
+        join(eq(stage, 1), gt("Era number", 1), gt("Charter Peak", 19)),
     )
     risk = [
         lt("Available Furs", 1),
@@ -845,8 +773,9 @@ for i, (
                 step(4) + sector(2) + [put("Legacy Choice", 2)],
             ),
         ],
-        join(gt(stage, 1), lt(stage, 4), gt("Era number", 3), gt(score, 1)),
+        join(gt(stage, 1), lt(stage, 4), gt("Era number", 3), gt("Charter Peak", 19)),
     )
+    routes += incidents(i, name)
     dispatch = "Charter dispatch " + name
     events.append(
         dict(
