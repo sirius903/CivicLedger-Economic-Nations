@@ -5,10 +5,10 @@
     "requiredTech": "Trapping",
     "cost": 55,
     "maintenance": 1,
-    "gold": 2,
+    "gold": 1,
     "production": 1,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -34,7 +34,7 @@
     "gold": 2,
     "culture": 1,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -60,7 +60,7 @@
     "gold": 2,
     "science": 1,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -86,7 +86,7 @@
     "gold": 2,
     "science": 2,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -112,7 +112,7 @@
     "gold": 2,
     "food": 2,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -138,7 +138,7 @@
     "gold": 2,
     "production": 2,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -164,7 +164,7 @@
     "gold": 2,
     "science": 2,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
@@ -190,7 +190,7 @@
     "gold": 2,
     "production": 1,
     "uniques": [
-      "Comment [Adds two points to the national industry score.]"
+      "Comment [Industry base +5, up to 20. See industry report for operation.]"
     ]
   },
   {
